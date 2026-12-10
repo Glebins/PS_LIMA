@@ -1,0 +1,516 @@
+{
+  "sample_id": 3197,
+  "regime": "confident_pos_white",
+  "true_quality": 7,
+  "true_label": 1,
+  "blackbox_pred": 1,
+  "blackbox_prob": 0.9201,
+  "selection_mode": "strict_pure",
+  "perturbation_strategy": "gaussian_type",
+  "proximity_weighted": true,
+  "instance_features": {
+    "type": "white",
+    "fixed acidity": 6.7,
+    "volatile acidity": 0.18,
+    "citric acid": 0.31,
+    "residual sugar": 10.6,
+    "chlorides": 0.035,
+    "free sulfur dioxide": 42.0,
+    "total sulfur dioxide": 143.0,
+    "density": 0.9957,
+    "pH": 3.08,
+    "sulphates": 0.49,
+    "alcohol": 9.8
+  },
+  "projected_features": [
+    "alcohol",
+    "volatile acidity",
+    "sulphates",
+    "residual sugar"
+  ],
+  "so2_clamped_neighbors": 0,
+  "metrics": {
+    "local_fidelity": 0.952,
+    "weighted_fidelity": 0.956254588017364,
+    "covered_fidelity": 1.0,
+    "coverage": 0.944,
+    "target_class_coverage": 0.9516129032258065,
+    "mean_selected_purity": 1.0,
+    "mean_kuznetsov_stability": 1.0,
+    "mean_stability_score": 0.7777234522716677,
+    "covers_explained_instance": true,
+    "n_selected_concepts": 3,
+    "avg_intent_size": 1.0,
+    "n_features_used": 3,
+    "used_features": [
+      "residual sugar",
+      "sulphates",
+      "volatile acidity"
+    ],
+    "lattice_total_concepts": 709,
+    "fragment_nodes": 12,
+    "target_class_nbr_rate": 0.992
+  },
+  "selected_concepts": [
+    {
+      "concept_id": 7,
+      "support": 166,
+      "support_ratio": 0.664,
+      "weighted_support": 0.6856,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.672,
+      "weighted_fidelity": 0.6927,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.5643,
+      "stability_score": 0.7822,
+      "covers_instance": true,
+      "n_active_features": 1,
+      "clauses": [
+        "type = white",
+        "residual sugar in [9.621, 16.921]"
+      ],
+      "intervals": {
+        "residual sugar": [
+          9.6208,
+          16.9212
+        ]
+      },
+      "extent_sample_indices_preview": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "neighbors": [
+        {
+          "concept_id": 0,
+          "direction": "more_general",
+          "support": 250,
+          "purity": 0.992,
+          "weighted_purity": 0.9929,
+          "covers_instance": true,
+          "clauses": [
+            "type = white"
+          ]
+        },
+        {
+          "concept_id": 9,
+          "direction": "more_specific",
+          "support": 121,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [9.490, 11.712]",
+            "residual sugar in [9.621, 16.921]"
+          ]
+        },
+        {
+          "concept_id": 10,
+          "direction": "more_specific",
+          "support": 120,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.154, 0.300]",
+            "residual sugar in [9.621, 16.921]"
+          ]
+        },
+        {
+          "concept_id": 21,
+          "direction": "more_specific",
+          "support": 111,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "sulphates in [0.316, 0.509]",
+            "residual sugar in [9.621, 16.921]"
+          ]
+        },
+        {
+          "concept_id": 25,
+          "direction": "more_specific",
+          "support": 108,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "sulphates in [0.464, 0.649]",
+            "residual sugar in [9.621, 16.921]"
+          ]
+        },
+        {
+          "concept_id": 29,
+          "direction": "more_specific",
+          "support": 105,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.046, 10.032]",
+            "residual sugar in [9.621, 16.921]"
+          ]
+        },
+        {
+          "concept_id": 30,
+          "direction": "more_specific",
+          "support": 105,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.201]",
+            "residual sugar in [9.621, 16.921]"
+          ]
+        },
+        {
+          "concept_id": 41,
+          "direction": "more_specific",
+          "support": 84,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "residual sugar in [11.375, 16.921]"
+          ]
+        },
+        {
+          "concept_id": 46,
+          "direction": "more_specific",
+          "support": 82,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "residual sugar in [9.621, 11.375]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 4,
+      "support": 166,
+      "support_ratio": 0.664,
+      "weighted_support": 0.6604,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.672,
+      "weighted_fidelity": 0.6675,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.5659,
+      "stability_score": 0.783,
+      "covers_instance": true,
+      "n_active_features": 1,
+      "clauses": [
+        "type = white",
+        "volatile acidity in [0.080, 0.201]"
+      ],
+      "intervals": {
+        "volatile acidity": [
+          0.08,
+          0.2013
+        ]
+      },
+      "extent_sample_indices_preview": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        20
+      ],
+      "neighbors": [
+        {
+          "concept_id": 0,
+          "direction": "more_general",
+          "support": 250,
+          "purity": 0.992,
+          "weighted_purity": 0.9929,
+          "covers_instance": true,
+          "clauses": [
+            "type = white"
+          ]
+        },
+        {
+          "concept_id": 15,
+          "direction": "more_specific",
+          "support": 112,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [9.490, 11.712]",
+            "volatile acidity in [0.080, 0.201]"
+          ]
+        },
+        {
+          "concept_id": 16,
+          "direction": "more_specific",
+          "support": 112,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.201]",
+            "sulphates in [0.464, 0.649]"
+          ]
+        },
+        {
+          "concept_id": 20,
+          "direction": "more_specific",
+          "support": 111,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.201]",
+            "residual sugar in [1.742, 11.375]"
+          ]
+        },
+        {
+          "concept_id": 23,
+          "direction": "more_specific",
+          "support": 109,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.046, 10.032]",
+            "volatile acidity in [0.080, 0.201]"
+          ]
+        },
+        {
+          "concept_id": 24,
+          "direction": "more_specific",
+          "support": 109,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.201]",
+            "sulphates in [0.316, 0.509]"
+          ]
+        },
+        {
+          "concept_id": 30,
+          "direction": "more_specific",
+          "support": 105,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.201]",
+            "residual sugar in [9.621, 16.921]"
+          ]
+        },
+        {
+          "concept_id": 38,
+          "direction": "more_specific",
+          "support": 84,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.154]"
+          ]
+        },
+        {
+          "concept_id": 44,
+          "direction": "more_specific",
+          "support": 82,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.154, 0.201]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 45,
+      "support": 82,
+      "support_ratio": 0.328,
+      "weighted_support": 0.3419,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.336,
+      "weighted_fidelity": 0.349,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.5361,
+      "stability_score": 0.768,
+      "covers_instance": true,
+      "n_active_features": 1,
+      "clauses": [
+        "type = white",
+        "sulphates in [0.464, 0.509]"
+      ],
+      "intervals": {
+        "sulphates": [
+          0.4645,
+          0.5093
+        ]
+      },
+      "extent_sample_indices_preview": [
+        1,
+        2,
+        4,
+        10,
+        11,
+        19,
+        20,
+        23,
+        26,
+        27,
+        36,
+        41,
+        42,
+        43,
+        57
+      ],
+      "neighbors": [
+        {
+          "concept_id": 6,
+          "direction": "more_general",
+          "support": 166,
+          "purity": 0.994,
+          "weighted_purity": 0.9956,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "sulphates in [0.316, 0.509]"
+          ]
+        },
+        {
+          "concept_id": 5,
+          "direction": "more_general",
+          "support": 166,
+          "purity": 0.994,
+          "weighted_purity": 0.9937,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "sulphates in [0.464, 0.649]"
+          ]
+        },
+        {
+          "concept_id": 83,
+          "direction": "more_specific",
+          "support": 60,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.046, 10.032]",
+            "sulphates in [0.464, 0.509]"
+          ]
+        },
+        {
+          "concept_id": 107,
+          "direction": "more_specific",
+          "support": 56,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "sulphates in [0.464, 0.509]",
+            "residual sugar in [1.742, 11.375]"
+          ]
+        },
+        {
+          "concept_id": 111,
+          "direction": "more_specific",
+          "support": 55,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.154, 0.300]",
+            "sulphates in [0.464, 0.509]"
+          ]
+        },
+        {
+          "concept_id": 112,
+          "direction": "more_specific",
+          "support": 55,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.201]",
+            "sulphates in [0.464, 0.509]"
+          ]
+        },
+        {
+          "concept_id": 128,
+          "direction": "more_specific",
+          "support": 53,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "sulphates in [0.464, 0.509]",
+            "residual sugar in [9.621, 16.921]"
+          ]
+        },
+        {
+          "concept_id": 138,
+          "direction": "more_specific",
+          "support": 51,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [9.490, 11.712]",
+            "sulphates in [0.464, 0.509]"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "sample_id": 4207,
+  "regime": "confident_neg_red",
+  "true_quality": 5,
+  "true_label": 0,
+  "blackbox_pred": 0,
+  "blackbox_prob": 0.0771,
+  "selection_mode": "strict_pure",
+  "perturbation_strategy": "gaussian_type",
+  "proximity_weighted": true,
+  "instance_features": {
+    "type": "red",
+    "fixed acidity": 8.4,
+    "volatile acidity": 0.65,
+    "citric acid": 0.6,
+    "residual sugar": 2.1,
+    "chlorides": 0.112,
+    "free sulfur dioxide": 12.0,
+    "total sulfur dioxide": 90.0,
+    "density": 0.9973,
+    "pH": 3.2,
+    "sulphates": 0.52,
+    "alcohol": 9.2
+  },
+  "projected_features": [
+    "alcohol",
+    "total sulfur dioxide",
+    "sulphates",
+    "density"
+  ],
+  "so2_clamped_neighbors": 0,
+  "metrics": {
+    "local_fidelity": 0.936,
+    "weighted_fidelity": 0.9352096465647076,
+    "covered_fidelity": 1.0,
+    "coverage": 0.928,
+    "target_class_coverage": 0.9354838709677419,
+    "mean_selected_purity": 1.0,
+    "mean_kuznetsov_stability": 1.0,
+    "mean_stability_score": 0.835728915234952,
+    "covers_explained_instance": true,
+    "n_selected_concepts": 3,
+    "avg_intent_size": 1.3333333333333333,
+    "n_features_used": 4,
+    "used_features": [
+      "alcohol",
+      "density",
+      "sulphates",
+      "total sulfur dioxide"
+    ],
+    "lattice_total_concepts": 695,
+    "fragment_nodes": 11,
+    "target_class_nbr_rate": 0.992
+  },
+  "selected_concepts": [
+    {
+      "concept_id": 6,
+      "support": 166,
+      "support_ratio": 0.664,
+      "weighted_support": 0.6773,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.672,
+      "weighted_fidelity": 0.6832,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.6701,
+      "stability_score": 0.8351,
+      "covers_instance": true,
+      "n_active_features": 1,
+      "clauses": [
+        "type = red",
+        "sulphates in [0.256, 0.549]"
+      ],
+      "intervals": {
+        "sulphates": [
+          0.2562,
+          0.5494
+        ]
+      },
+      "extent_sample_indices_preview": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19
+      ],
+      "neighbors": [
+        {
+          "concept_id": 0,
+          "direction": "more_general",
+          "support": 250,
+          "purity": 0.992,
+          "weighted_purity": 0.9941,
+          "covers_instance": true,
+          "clauses": [
+            "type = red"
+          ]
+        },
+        {
+          "concept_id": 9,
+          "direction": "more_specific",
+          "support": 116,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "sulphates in [0.256, 0.549]",
+            "density in [0.997, 1.000]"
+          ]
+        },
+        {
+          "concept_id": 11,
+          "direction": "more_specific",
+          "support": 115,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.000, 9.409]",
+            "sulphates in [0.256, 0.549]"
+          ]
+        },
+        {
+          "concept_id": 20,
+          "direction": "more_specific",
+          "support": 111,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "total sulfur dioxide in [41.514, 98.052]",
+            "sulphates in [0.256, 0.549]"
+          ]
+        },
+        {
+          "concept_id": 23,
+          "direction": "more_specific",
+          "support": 109,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "total sulfur dioxide in [82.647, 139.129]",
+            "sulphates in [0.256, 0.549]"
+          ]
+        },
+        {
+          "concept_id": 30,
+          "direction": "more_specific",
+          "support": 106,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.920, 10.921]",
+            "sulphates in [0.256, 0.549]"
+          ]
+        },
+        {
+          "concept_id": 31,
+          "direction": "more_specific",
+          "support": 106,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "sulphates in [0.256, 0.549]",
+            "density in [0.995, 0.998]"
+          ]
+        },
+        {
+          "concept_id": 38,
+          "direction": "more_specific",
+          "support": 84,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "sulphates in [0.256, 0.481]"
+          ]
+        },
+        {
+          "concept_id": 43,
+          "direction": "more_specific",
+          "support": 82,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "sulphates in [0.481, 0.549]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 2,
+      "support": 166,
+      "support_ratio": 0.664,
+      "weighted_support": 0.6711,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.672,
+      "weighted_fidelity": 0.677,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.693,
+      "stability_score": 0.8465,
+      "covers_instance": true,
+      "n_active_features": 1,
+      "clauses": [
+        "type = red",
+        "alcohol in [8.000, 9.409]"
+      ],
+      "intervals": {
+        "alcohol": [
+          8.0,
+          9.4093
+        ]
+      },
+      "extent_sample_indices_preview": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18
+      ],
+      "neighbors": [
+        {
+          "concept_id": 0,
+          "direction": "more_general",
+          "support": 250,
+          "purity": 0.992,
+          "weighted_purity": 0.9941,
+          "covers_instance": true,
+          "clauses": [
+            "type = red"
+          ]
+        },
+        {
+          "concept_id": 11,
+          "direction": "more_specific",
+          "support": 115,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.000, 9.409]",
+            "sulphates in [0.256, 0.549]"
+          ]
+        },
+        {
+          "concept_id": 13,
+          "direction": "more_specific",
+          "support": 113,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.000, 9.409]",
+            "total sulfur dioxide in [41.514, 98.052]"
+          ]
+        },
+        {
+          "concept_id": 17,
+          "direction": "more_specific",
+          "support": 111,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.000, 9.409]",
+            "sulphates in [0.481, 0.762]"
+          ]
+        },
+        {
+          "concept_id": 18,
+          "direction": "more_specific",
+          "support": 111,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.000, 9.409]",
+            "density in [0.995, 0.998]"
+          ]
+        },
+        {
+          "concept_id": 27,
+          "direction": "more_specific",
+          "support": 108,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.000, 9.409]",
+            "total sulfur dioxide in [82.647, 139.129]"
+          ]
+        },
+        {
+          "concept_id": 28,
+          "direction": "more_specific",
+          "support": 107,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.000, 9.409]",
+            "density in [0.997, 1.000]"
+          ]
+        },
+        {
+          "concept_id": 34,
+          "direction": "more_specific",
+          "support": 84,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.000, 8.920]"
+          ]
+        },
+        {
+          "concept_id": 41,
+          "direction": "more_specific",
+          "support": 82,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.920, 9.409]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 19,
+      "support": 111,
+      "support_ratio": 0.444,
+      "weighted_support": 0.4406,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.452,
+      "weighted_fidelity": 0.4465,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.6512,
+      "stability_score": 0.8256,
+      "covers_instance": true,
+      "n_active_features": 2,
+      "clauses": [
+        "type = red",
+        "total sulfur dioxide in [82.647, 139.129]",
+        "density in [0.995, 0.998]"
+      ],
+      "intervals": {
+        "total sulfur dioxide": [
+          82.6467,
+          139.1291
+        ],
+        "density": [
+          0.9945,
+          0.9976
+        ]
+      },
+      "extent_sample_indices_preview": [
+        0,
+        5,
+        7,
+        9,
+        10,
+        13,
+        15,
+        17,
+        21,
+        22,
+        26,
+        27,
+        28,
+        29,
+        31
+      ],
+      "neighbors": [
+        {
+          "concept_id": 8,
+          "direction": "more_general",
+          "support": 166,
+          "purity": 0.994,
+          "weighted_purity": 0.9952,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "density in [0.995, 0.998]"
+          ]
+        },
+        {
+          "concept_id": 3,
+          "direction": "more_general",
+          "support": 166,
+          "purity": 0.994,
+          "weighted_purity": 0.9959,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "total sulfur dioxide in [82.647, 139.129]"
+          ]
+        },
+        {
+          "concept_id": 52,
+          "direction": "more_specific",
+          "support": 76,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.000, 9.409]",
+            "total sulfur dioxide in [82.647, 139.129]",
+            "density in [0.995, 0.998]"
+          ]
+        },
+        {
+          "concept_id": 61,
+          "direction": "more_specific",
+          "support": 74,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "total sulfur dioxide in [82.647, 139.129]",
+            "sulphates in [0.481, 0.762]",
+            "density in [0.995, 0.998]"
+          ]
+        },
+        {
+          "concept_id": 64,
+          "direction": "more_specific",
+          "support": 73,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [8.920, 10.921]",
+            "total sulfur dioxide in [82.647, 139.129]",
+            "density in [0.995, 0.998]"
+          ]
+        },
+        {
+          "concept_id": 71,
+          "direction": "more_specific",
+          "support": 70,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "total sulfur dioxide in [82.647, 139.129]",
+            "sulphates in [0.256, 0.549]",
+            "density in [0.995, 0.998]"
+          ]
+        },
+        {
+          "concept_id": 92,
+          "direction": "more_specific",
+          "support": 57,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "total sulfur dioxide in [82.647, 98.052]",
+            "density in [0.995, 0.998]"
+          ]
+        },
+        {
+          "concept_id": 98,
+          "direction": "more_specific",
+          "support": 57,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "total sulfur dioxide in [82.647, 139.129]",
+            "density in [0.995, 0.997]"
+          ]
+        },
+        {
+          "concept_id": 122,
+          "direction": "more_specific",
+          "support": 54,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "total sulfur dioxide in [82.647, 139.129]",
+            "density in [0.997, 0.998]"
+          ]
+        },
+        {
+          "concept_id": 130,
+          "direction": "more_specific",
+          "support": 54,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "total sulfur dioxide in [98.052, 139.129]",
+            "density in [0.995, 0.998]"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "sample_id": 4749,
+  "regime": "confident_pos_red",
+  "true_quality": 7,
+  "true_label": 1,
+  "blackbox_pred": 1,
+  "blackbox_prob": 0.9209,
+  "selection_mode": "strict_pure",
+  "perturbation_strategy": "gaussian_type",
+  "proximity_weighted": true,
+  "instance_features": {
+    "type": "red",
+    "fixed acidity": 10.2,
+    "volatile acidity": 0.44,
+    "citric acid": 0.42,
+    "residual sugar": 2.0,
+    "chlorides": 0.071,
+    "free sulfur dioxide": 7.0,
+    "total sulfur dioxide": 20.0,
+    "density": 0.9957,
+    "pH": 3.14,
+    "sulphates": 0.79,
+    "alcohol": 11.1
+  },
+  "projected_features": [
+    "alcohol",
+    "residual sugar",
+    "volatile acidity",
+    "chlorides"
+  ],
+  "so2_clamped_neighbors": 42,
+  "metrics": {
+    "local_fidelity": 0.924,
+    "weighted_fidelity": 0.9287707059216701,
+    "covered_fidelity": 1.0,
+    "coverage": 0.9,
+    "target_class_coverage": 0.9221311475409836,
+    "mean_selected_purity": 1.0,
+    "mean_kuznetsov_stability": 1.0,
+    "mean_stability_score": 0.8230403050820706,
+    "covers_explained_instance": true,
+    "n_selected_concepts": 3,
+    "avg_intent_size": 1.0,
+    "n_features_used": 3,
+    "used_features": [
+      "alcohol",
+      "chlorides",
+      "residual sugar"
+    ],
+    "lattice_total_concepts": 697,
+    "fragment_nodes": 11,
+    "target_class_nbr_rate": 0.976
+  },
+  "selected_concepts": [
+    {
+      "concept_id": 3,
+      "support": 166,
+      "support_ratio": 0.664,
+      "weighted_support": 0.6781,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.688,
+      "weighted_fidelity": 0.6962,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.6387,
+      "stability_score": 0.8194,
+      "covers_instance": true,
+      "n_active_features": 1,
+      "clauses": [
+        "type = red",
+        "residual sugar in [1.720, 3.805]"
+      ],
+      "intervals": {
+        "residual sugar": [
+          1.7204,
+          3.805
+        ]
+      },
+      "extent_sample_indices_preview": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        11,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "neighbors": [
+        {
+          "concept_id": 0,
+          "direction": "more_general",
+          "support": 250,
+          "purity": 0.976,
+          "weighted_purity": 0.9818,
+          "covers_instance": true,
+          "clauses": [
+            "type = red"
+          ]
+        },
+        {
+          "concept_id": 9,
+          "direction": "more_specific",
+          "support": 121,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.820, 12.821]",
+            "residual sugar in [1.720, 3.805]"
+          ]
+        },
+        {
+          "concept_id": 10,
+          "direction": "more_specific",
+          "support": 120,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "residual sugar in [1.720, 3.805]",
+            "volatile acidity in [0.393, 0.655]"
+          ]
+        },
+        {
+          "concept_id": 13,
+          "direction": "more_specific",
+          "support": 114,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "residual sugar in [1.720, 3.805]",
+            "chlorides in [0.063, 0.140]"
+          ]
+        },
+        {
+          "concept_id": 23,
+          "direction": "more_specific",
+          "support": 109,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "residual sugar in [1.720, 3.805]",
+            "chlorides in [0.009, 0.078]"
+          ]
+        },
+        {
+          "concept_id": 27,
+          "direction": "more_specific",
+          "support": 105,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [9.520, 11.309]",
+            "residual sugar in [1.720, 3.805]"
+          ]
+        },
+        {
+          "concept_id": 28,
+          "direction": "more_specific",
+          "support": 105,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "residual sugar in [1.720, 3.805]",
+            "volatile acidity in [0.159, 0.478]"
+          ]
+        },
+        {
+          "concept_id": 35,
+          "direction": "more_specific",
+          "support": 84,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "residual sugar in [2.221, 3.805]"
+          ]
+        },
+        {
+          "concept_id": 42,
+          "direction": "more_specific",
+          "support": 82,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "residual sugar in [1.720, 2.221]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 1,
+      "support": 166,
+      "support_ratio": 0.664,
+      "weighted_support": 0.6729,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.688,
+      "weighted_fidelity": 0.6911,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.6508,
+      "stability_score": 0.8254,
+      "covers_instance": true,
+      "n_active_features": 1,
+      "clauses": [
+        "type = red",
+        "alcohol in [10.820, 12.821]"
+      ],
+      "intervals": {
+        "alcohol": [
+          10.8204,
+          12.8215
+        ]
+      },
+      "extent_sample_indices_preview": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        13,
+        14,
+        15,
+        16,
+        17,
+        21,
+        22
+      ],
+      "neighbors": [
+        {
+          "concept_id": 0,
+          "direction": "more_general",
+          "support": 250,
+          "purity": 0.976,
+          "weighted_purity": 0.9818,
+          "covers_instance": true,
+          "clauses": [
+            "type = red"
+          ]
+        },
+        {
+          "concept_id": 9,
+          "direction": "more_specific",
+          "support": 121,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.820, 12.821]",
+            "residual sugar in [1.720, 3.805]"
+          ]
+        },
+        {
+          "concept_id": 14,
+          "direction": "more_specific",
+          "support": 113,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.820, 12.821]",
+            "chlorides in [0.009, 0.078]"
+          ]
+        },
+        {
+          "concept_id": 16,
+          "direction": "more_specific",
+          "support": 112,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.820, 12.821]",
+            "volatile acidity in [0.159, 0.478]"
+          ]
+        },
+        {
+          "concept_id": 30,
+          "direction": "more_specific",
+          "support": 104,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.820, 12.821]",
+            "chlorides in [0.063, 0.140]"
+          ]
+        },
+        {
+          "concept_id": 31,
+          "direction": "more_specific",
+          "support": 102,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.820, 12.821]",
+            "residual sugar in [0.600, 2.221]"
+          ]
+        },
+        {
+          "concept_id": 32,
+          "direction": "more_specific",
+          "support": 100,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.820, 12.821]",
+            "volatile acidity in [0.393, 0.655]"
+          ]
+        },
+        {
+          "concept_id": 33,
+          "direction": "more_specific",
+          "support": 84,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "alcohol in [11.309, 12.821]"
+          ]
+        },
+        {
+          "concept_id": 41,
+          "direction": "more_specific",
+          "support": 82,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.820, 11.309]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 44,
+      "support": 82,
+      "support_ratio": 0.328,
+      "weighted_support": 0.3446,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.352,
+      "weighted_fidelity": 0.3628,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.6487,
+      "stability_score": 0.8244,
+      "covers_instance": true,
+      "n_active_features": 1,
+      "clauses": [
+        "type = red",
+        "chlorides in [0.063, 0.078]"
+      ],
+      "intervals": {
+        "chlorides": [
+          0.0629,
+          0.0784
+        ]
+      },
+      "extent_sample_indices_preview": [
+        10,
+        13,
+        15,
+        17,
+        18,
+        20,
+        24,
+        25,
+        26,
+        30,
+        32,
+        36,
+        41,
+        42,
+        49
+      ],
+      "neighbors": [
+        {
+          "concept_id": 8,
+          "direction": "more_general",
+          "support": 166,
+          "purity": 0.9759,
+          "weighted_purity": 0.9813,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "chlorides in [0.009, 0.078]"
+          ]
+        },
+        {
+          "concept_id": 7,
+          "direction": "more_general",
+          "support": 166,
+          "purity": 0.988,
+          "weighted_purity": 0.9916,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "chlorides in [0.063, 0.140]"
+          ]
+        },
+        {
+          "concept_id": 94,
+          "direction": "more_specific",
+          "support": 58,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [9.520, 11.309]",
+            "chlorides in [0.063, 0.078]"
+          ]
+        },
+        {
+          "concept_id": 100,
+          "direction": "more_specific",
+          "support": 57,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "residual sugar in [1.720, 3.805]",
+            "chlorides in [0.063, 0.078]"
+          ]
+        },
+        {
+          "concept_id": 101,
+          "direction": "more_specific",
+          "support": 57,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "volatile acidity in [0.159, 0.478]",
+            "chlorides in [0.063, 0.078]"
+          ]
+        },
+        {
+          "concept_id": 122,
+          "direction": "more_specific",
+          "support": 53,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "residual sugar in [0.600, 2.221]",
+            "chlorides in [0.063, 0.078]"
+          ]
+        },
+        {
+          "concept_id": 140,
+          "direction": "more_specific",
+          "support": 51,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.820, 12.821]",
+            "chlorides in [0.063, 0.078]"
+          ]
+        },
+        {
+          "concept_id": 144,
+          "direction": "more_specific",
+          "support": 51,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = red",
+            "volatile acidity in [0.393, 0.655]",
+            "chlorides in [0.063, 0.078]"
+          ]
+        }
+      ]
+    }
+  ]
+}

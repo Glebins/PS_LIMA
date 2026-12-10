@@ -1,0 +1,9 @@
+sample_id,type,y_true,y_pred,prob_pos,quality,regime
+3197,white,1,1,0.9200555555555555,7,confident_pos_white
+4749,red,1,1,0.9209444444444447,7,confident_pos_red
+355,white,0,0,0.09957936507936506,5,confident_neg_white
+4207,red,0,0,0.0771111111111111,5,confident_neg_red
+2403,white,0,1,0.5003690476190477,5,borderline_white
+5123,red,0,1,0.5020370370370371,5,borderline_red
+2234,white,0,1,0.6800714285714288,5,misclassified_fp
+4223,red,1,0,0.3181825396825397,6,misclassified_fn

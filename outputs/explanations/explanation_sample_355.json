@@ -1,0 +1,466 @@
+{
+  "sample_id": 355,
+  "regime": "confident_neg_white",
+  "true_quality": 5,
+  "true_label": 0,
+  "blackbox_pred": 0,
+  "blackbox_prob": 0.0996,
+  "selection_mode": "strict_pure",
+  "perturbation_strategy": "gaussian_type",
+  "proximity_weighted": true,
+  "instance_features": {
+    "type": "white",
+    "fixed acidity": 6.2,
+    "volatile acidity": 0.35,
+    "citric acid": 0.04,
+    "residual sugar": 1.2,
+    "chlorides": 0.06,
+    "free sulfur dioxide": 23.0,
+    "total sulfur dioxide": 108.0,
+    "density": 0.9934,
+    "pH": 3.26,
+    "sulphates": 0.54,
+    "alcohol": 9.2
+  },
+  "projected_features": [
+    "density",
+    "alcohol",
+    "free sulfur dioxide",
+    "residual sugar"
+  ],
+  "so2_clamped_neighbors": 0,
+  "metrics": {
+    "local_fidelity": 0.812,
+    "weighted_fidelity": 0.814767078970077,
+    "covered_fidelity": 1.0,
+    "coverage": 0.772,
+    "target_class_coverage": 0.8041666666666667,
+    "mean_selected_purity": 1.0,
+    "mean_kuznetsov_stability": 0.9208333333333334,
+    "mean_stability_score": 0.7166290208087789,
+    "covers_explained_instance": true,
+    "n_selected_concepts": 3,
+    "avg_intent_size": 2.0,
+    "n_features_used": 4,
+    "used_features": [
+      "alcohol",
+      "density",
+      "free sulfur dioxide",
+      "residual sugar"
+    ],
+    "lattice_total_concepts": 403,
+    "fragment_nodes": 14,
+    "target_class_nbr_rate": 0.96
+  },
+  "selected_concepts": [
+    {
+      "concept_id": 4,
+      "support": 166,
+      "support_ratio": 0.664,
+      "weighted_support": 0.6705,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.704,
+      "weighted_fidelity": 0.7046,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.4847,
+      "stability_score": 0.7424,
+      "covers_instance": true,
+      "n_active_features": 1,
+      "clauses": [
+        "type = white",
+        "alcohol in [8.000, 9.432]"
+      ],
+      "intervals": {
+        "alcohol": [
+          8.0,
+          9.4324
+        ]
+      },
+      "extent_sample_indices_preview": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18
+      ],
+      "neighbors": [
+        {
+          "concept_id": 0,
+          "direction": "more_general",
+          "support": 250,
+          "purity": 0.96,
+          "weighted_purity": 0.966,
+          "covers_instance": true,
+          "clauses": [
+            "type = white"
+          ]
+        },
+        {
+          "concept_id": 8,
+          "direction": "more_specific",
+          "support": 116,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.000, 9.432]",
+            "free sulfur dioxide in [2.420, 26.365]"
+          ]
+        },
+        {
+          "concept_id": 10,
+          "direction": "more_specific",
+          "support": 113,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.000, 9.432]",
+            "residual sugar in [0.600, 1.975]"
+          ]
+        },
+        {
+          "concept_id": 14,
+          "direction": "more_specific",
+          "support": 111,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "density in [0.989, 0.994]",
+            "alcohol in [8.000, 9.432]"
+          ]
+        },
+        {
+          "concept_id": 22,
+          "direction": "more_specific",
+          "support": 108,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.000, 9.432]",
+            "free sulfur dioxide in [19.522, 43.626]"
+          ]
+        },
+        {
+          "concept_id": 23,
+          "direction": "more_specific",
+          "support": 107,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "density in [0.993, 0.998]",
+            "alcohol in [8.000, 9.432]"
+          ]
+        },
+        {
+          "concept_id": 29,
+          "direction": "more_specific",
+          "support": 84,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.000, 8.890]"
+          ]
+        },
+        {
+          "concept_id": 34,
+          "direction": "more_specific",
+          "support": 82,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.890, 9.432]"
+          ]
+        },
+        {
+          "concept_id": 101,
+          "direction": "more_specific",
+          "support": 53,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.000, 9.432]",
+            "residual sugar in [1.975, 7.521]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 82,
+      "support": 54,
+      "support_ratio": 0.216,
+      "weighted_support": 0.2252,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.256,
+      "weighted_fidelity": 0.2593,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.5192,
+      "stability_score": 0.7596,
+      "covers_instance": true,
+      "n_active_features": 2,
+      "clauses": [
+        "type = white",
+        "density in [0.993, 0.994]",
+        "residual sugar in [0.600, 1.975]"
+      ],
+      "intervals": {
+        "density": [
+          0.9927,
+          0.9939
+        ],
+        "residual sugar": [
+          0.6,
+          1.9748
+        ]
+      },
+      "extent_sample_indices_preview": [
+        5,
+        10,
+        13,
+        15,
+        30,
+        32,
+        33,
+        36,
+        37,
+        38,
+        41,
+        49,
+        52,
+        62,
+        66
+      ],
+      "neighbors": [
+        {
+          "concept_id": 33,
+          "direction": "more_general",
+          "support": 82,
+          "purity": 0.9756,
+          "weighted_purity": 0.9773,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "density in [0.993, 0.994]"
+          ]
+        },
+        {
+          "concept_id": 20,
+          "direction": "more_general",
+          "support": 109,
+          "purity": 0.9817,
+          "weighted_purity": 0.9847,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "density in [0.993, 0.998]",
+            "residual sugar in [0.600, 1.975]"
+          ]
+        },
+        {
+          "concept_id": 15,
+          "direction": "more_general",
+          "support": 111,
+          "purity": 0.991,
+          "weighted_purity": 0.993,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "density in [0.989, 0.994]",
+            "residual sugar in [0.600, 1.975]"
+          ]
+        },
+        {
+          "concept_id": 136,
+          "direction": "more_specific",
+          "support": 38,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "density in [0.993, 0.994]",
+            "free sulfur dioxide in [2.420, 26.365]",
+            "residual sugar in [0.600, 1.975]"
+          ]
+        },
+        {
+          "concept_id": 168,
+          "direction": "more_specific",
+          "support": 34,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "density in [0.993, 0.994]",
+            "alcohol in [8.000, 9.432]",
+            "residual sugar in [0.600, 1.975]"
+          ]
+        },
+        {
+          "concept_id": 169,
+          "direction": "more_specific",
+          "support": 34,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "density in [0.993, 0.994]",
+            "free sulfur dioxide in [19.522, 43.626]",
+            "residual sugar in [0.600, 1.975]"
+          ]
+        },
+        {
+          "concept_id": 183,
+          "direction": "more_specific",
+          "support": 33,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "density in [0.993, 0.994]",
+            "alcohol in [8.890, 11.112]",
+            "residual sugar in [0.600, 1.975]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 361,
+      "support": 17,
+      "support_ratio": 0.068,
+      "weighted_support": 0.0679,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.108,
+      "weighted_fidelity": 0.102,
+      "kuznetsov_stability": 0.7625,
+      "margin_confidence": 0.5333,
+      "stability_score": 0.6479,
+      "covers_instance": false,
+      "n_active_features": 3,
+      "clauses": [
+        "type = white",
+        "density in [0.994, 0.998]",
+        "free sulfur dioxide in [2.420, 26.365]",
+        "residual sugar in [1.975, 7.521]"
+      ],
+      "intervals": {
+        "density": [
+          0.9939,
+          0.9976
+        ],
+        "free sulfur dioxide": [
+          2.4198,
+          26.3654
+        ],
+        "residual sugar": [
+          1.9748,
+          7.5212
+        ]
+      },
+      "extent_sample_indices_preview": [
+        1,
+        51,
+        70,
+        84,
+        85,
+        99,
+        129,
+        145,
+        155,
+        162,
+        165,
+        174,
+        182,
+        200,
+        208
+      ],
+      "neighbors": [
+        {
+          "concept_id": 215,
+          "direction": "more_general",
+          "support": 29,
+          "purity": 0.9655,
+          "weighted_purity": 0.9702,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "density in [0.994, 0.998]",
+            "residual sugar in [1.975, 7.521]"
+          ]
+        },
+        {
+          "concept_id": 172,
+          "direction": "more_general",
+          "support": 35,
+          "purity": 0.9714,
+          "weighted_purity": 0.9705,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "density in [0.993, 0.998]",
+            "free sulfur dioxide in [2.420, 26.365]",
+            "residual sugar in [1.975, 7.521]"
+          ]
+        },
+        {
+          "concept_id": 91,
+          "direction": "more_general",
+          "support": 54,
+          "purity": 0.9815,
+          "weighted_purity": 0.9853,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "density in [0.994, 0.998]",
+            "free sulfur dioxide in [2.420, 26.365]"
+          ]
+        },
+        {
+          "concept_id": 398,
+          "direction": "more_specific",
+          "support": 15,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "density in [0.994, 0.998]",
+            "alcohol in [8.890, 11.112]",
+            "free sulfur dioxide in [2.420, 26.365]",
+            "residual sugar in [1.975, 7.521]"
+          ]
+        }
+      ]
+    }
+  ]
+}

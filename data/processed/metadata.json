@@ -1,0 +1,140 @@
+{
+  "categorical_features": [
+    "type"
+  ],
+  "numerical_features": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "feature_bounds": {
+    "fixed acidity": [
+      3.8,
+      15.9
+    ],
+    "volatile acidity": [
+      0.08,
+      1.58
+    ],
+    "citric acid": [
+      0.0,
+      1.66
+    ],
+    "residual sugar": [
+      0.6,
+      65.8
+    ],
+    "chlorides": [
+      0.009,
+      0.611
+    ],
+    "free sulfur dioxide": [
+      1.0,
+      289.0
+    ],
+    "total sulfur dioxide": [
+      6.0,
+      440.0
+    ],
+    "density": [
+      0.98711,
+      1.03898
+    ],
+    "pH": [
+      2.72,
+      4.01
+    ],
+    "sulphates": [
+      0.22,
+      2.0
+    ],
+    "alcohol": [
+      8.0,
+      14.9
+    ]
+  },
+  "type_feature_stds": {
+    "red": {
+      "fixed acidity": 1.7507832105495476,
+      "volatile acidity": 0.18447967486702854,
+      "citric acid": 0.19599410724698585,
+      "residual sugar": 1.386528847729027,
+      "chlorides": 0.0500525714378831,
+      "free sulfur dioxide": 10.452128986979671,
+      "total sulfur dioxide": 33.82304304196513,
+      "density": 0.0018790842814162198,
+      "pH": 0.15327016334800642,
+      "sulphates": 0.17218910336286722,
+      "alcohol": 1.083081600220824
+    },
+    "white": {
+      "fixed acidity": 0.8530808019495443,
+      "volatile acidity": 0.10345674115082436,
+      "citric acid": 0.12243320624253881,
+      "residual sugar": 4.855673313154792,
+      "chlorides": 0.02343087191953992,
+      "free sulfur dioxide": 17.31396542281887,
+      "total sulfur dioxide": 43.67356099001606,
+      "density": 0.0029143369560241925,
+      "pH": 0.1526004164164167,
+      "sulphates": 0.11340179687401829,
+      "alcohol": 1.202751030123321
+    }
+  },
+  "global_feature_stds": {
+    "fixed acidity": 1.3141524085872034,
+    "volatile acidity": 0.16811199209650332,
+    "citric acid": 0.1472445726990218,
+    "residual sugar": 4.500144977210024,
+    "chlorides": 0.03723349625668759,
+    "free sulfur dioxide": 17.87099393644545,
+    "total sulfur dioxide": 57.22888076860168,
+    "density": 0.002965364588325438,
+    "pH": 0.16090597208830618,
+    "sulphates": 0.1496579226829828,
+    "alcohol": 1.1748334896015393
+  },
+  "train_size": 4236,
+  "test_size": 1059,
+  "eda_summary": {
+    "raw_rows": 6497,
+    "raw_columns": 13,
+    "rows_with_missing": 34,
+    "missing_per_column": {
+      "fixed acidity": 10,
+      "volatile acidity": 8,
+      "citric acid": 3,
+      "residual sugar": 2,
+      "chlorides": 2,
+      "pH": 9,
+      "sulphates": 4
+    },
+    "rows_after_dropna": 6463,
+    "exact_duplicates": 1168,
+    "feature_duplicates": 1168,
+    "rows_after_dedup": 5295,
+    "free_gt_total_so2_violations": 0,
+    "type_counts_after_dedup": {
+      "white": 3942,
+      "red": 1353
+    },
+    "positive_rate_after_dedup": 0.6262511803588291,
+    "quality_distribution_after_dedup": {
+      "3": 30,
+      "4": 204,
+      "5": 1745,
+      "6": 2311,
+      "7": 852,
+      "8": 148,
+      "9": 5
+    }
+  }
+}

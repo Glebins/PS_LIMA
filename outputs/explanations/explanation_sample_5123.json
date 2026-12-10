@@ -1,0 +1,284 @@
+{
+  "sample_id": 5123,
+  "regime": "borderline_red",
+  "true_quality": 5,
+  "true_label": 0,
+  "blackbox_pred": 1,
+  "blackbox_prob": 0.502,
+  "selection_mode": "alpha_weak",
+  "perturbation_strategy": "gaussian_type",
+  "proximity_weighted": true,
+  "instance_features": {
+    "type": "red",
+    "fixed acidity": 8.0,
+    "volatile acidity": 0.52,
+    "citric acid": 0.25,
+    "residual sugar": 2.0,
+    "chlorides": 0.078,
+    "free sulfur dioxide": 19.0,
+    "total sulfur dioxide": 59.0,
+    "density": 0.9961,
+    "pH": 3.3,
+    "sulphates": 0.48,
+    "alcohol": 10.2
+  },
+  "projected_features": [
+    "alcohol",
+    "volatile acidity",
+    "free sulfur dioxide",
+    "sulphates"
+  ],
+  "so2_clamped_neighbors": 1,
+  "metrics": {
+    "local_fidelity": 0.84,
+    "weighted_fidelity": 0.8480004739997347,
+    "covered_fidelity": 0.8275862068965517,
+    "coverage": 0.116,
+    "target_class_coverage": 0.4067796610169492,
+    "mean_selected_purity": 0.8603896103896104,
+    "mean_kuznetsov_stability": 0.96875,
+    "mean_stability_score": 0.5860316619185688,
+    "covers_explained_instance": false,
+    "n_selected_concepts": 2,
+    "avg_intent_size": 3.5,
+    "n_features_used": 4,
+    "used_features": [
+      "alcohol",
+      "free sulfur dioxide",
+      "sulphates",
+      "volatile acidity"
+    ],
+    "lattice_total_concepts": 696,
+    "fragment_nodes": 14,
+    "target_class_nbr_rate": 0.236
+  },
+  "selected_concepts": [
+    {
+      "concept_id": 483,
+      "support": 21,
+      "support_ratio": 0.084,
+      "weighted_support": 0.0813,
+      "purity": 0.8571,
+      "weighted_purity": 0.8414,
+      "single_fidelity": 0.824,
+      "weighted_fidelity": 0.8325,
+      "kuznetsov_stability": 0.95,
+      "margin_confidence": 0.2037,
+      "stability_score": 0.5769,
+      "covers_instance": false,
+      "n_active_features": 3,
+      "clauses": [
+        "type = red",
+        "alcohol in [10.409, 11.921]",
+        "free sulfur dioxide in [20.948, 31.452]",
+        "sulphates in [0.441, 0.722]"
+      ],
+      "intervals": {
+        "alcohol": [
+          10.4093,
+          11.9215
+        ],
+        "free sulfur dioxide": [
+          20.9478,
+          31.4516
+        ],
+        "sulphates": [
+          0.4412,
+          0.7219
+        ]
+      },
+      "extent_sample_indices_preview": [
+        22,
+        27,
+        61,
+        62,
+        68,
+        77,
+        100,
+        126,
+        128,
+        131,
+        134,
+        168,
+        172,
+        191,
+        207
+      ],
+      "neighbors": [
+        {
+          "concept_id": 275,
+          "direction": "more_general",
+          "support": 34,
+          "purity": 0.6765,
+          "weighted_purity": 0.6689,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.409, 11.921]",
+            "free sulfur dioxide in [20.948, 31.452]"
+          ]
+        },
+        {
+          "concept_id": 223,
+          "direction": "more_general",
+          "support": 38,
+          "purity": 0.6579,
+          "weighted_purity": 0.6267,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "alcohol in [9.920, 11.921]",
+            "free sulfur dioxide in [20.948, 31.452]",
+            "sulphates in [0.441, 0.722]"
+          ]
+        },
+        {
+          "concept_id": 207,
+          "direction": "more_general",
+          "support": 39,
+          "purity": 0.6923,
+          "weighted_purity": 0.6659,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.409, 11.921]",
+            "free sulfur dioxide in [16.864, 31.452]",
+            "sulphates in [0.441, 0.722]"
+          ]
+        },
+        {
+          "concept_id": 630,
+          "direction": "more_specific",
+          "support": 17,
+          "purity": 0.8235,
+          "weighted_purity": 0.7989,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "alcohol in [10.409, 11.921]",
+            "volatile acidity in [0.239, 0.558]",
+            "free sulfur dioxide in [20.948, 31.452]",
+            "sulphates in [0.441, 0.722]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 478,
+      "support": 22,
+      "support_ratio": 0.088,
+      "weighted_support": 0.0823,
+      "purity": 0.8636,
+      "weighted_purity": 0.8509,
+      "single_fidelity": 0.828,
+      "weighted_fidelity": 0.8348,
+      "kuznetsov_stability": 0.9875,
+      "margin_confidence": 0.2029,
+      "stability_score": 0.5952,
+      "covers_instance": false,
+      "n_active_features": 4,
+      "clauses": [
+        "type = red",
+        "alcohol in [9.920, 11.921]",
+        "volatile acidity in [0.239, 0.473]",
+        "free sulfur dioxide in [20.948, 31.452]",
+        "sulphates in [0.441, 0.722]"
+      ],
+      "intervals": {
+        "alcohol": [
+          9.9204,
+          11.9215
+        ],
+        "volatile acidity": [
+          0.2389,
+          0.4729
+        ],
+        "free sulfur dioxide": [
+          20.9478,
+          31.4516
+        ],
+        "sulphates": [
+          0.4412,
+          0.7219
+        ]
+      },
+      "extent_sample_indices_preview": [
+        22,
+        27,
+        42,
+        61,
+        62,
+        64,
+        68,
+        77,
+        86,
+        101,
+        126,
+        131,
+        164,
+        172,
+        191
+      ],
+      "neighbors": [
+        {
+          "concept_id": 401,
+          "direction": "more_general",
+          "support": 25,
+          "purity": 0.76,
+          "weighted_purity": 0.7538,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "volatile acidity in [0.239, 0.473]",
+            "free sulfur dioxide in [20.948, 31.452]",
+            "sulphates in [0.441, 0.722]"
+          ]
+        },
+        {
+          "concept_id": 370,
+          "direction": "more_general",
+          "support": 27,
+          "purity": 0.7407,
+          "weighted_purity": 0.7094,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "alcohol in [9.920, 11.921]",
+            "volatile acidity in [0.239, 0.558]",
+            "free sulfur dioxide in [20.948, 31.452]",
+            "sulphates in [0.441, 0.722]"
+          ]
+        },
+        {
+          "concept_id": 328,
+          "direction": "more_general",
+          "support": 30,
+          "purity": 0.7333,
+          "weighted_purity": 0.7219,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "alcohol in [9.920, 11.921]",
+            "volatile acidity in [0.239, 0.473]",
+            "free sulfur dioxide in [20.948, 31.452]"
+          ]
+        },
+        {
+          "concept_id": 298,
+          "direction": "more_general",
+          "support": 33,
+          "purity": 0.697,
+          "weighted_purity": 0.672,
+          "covers_instance": false,
+          "clauses": [
+            "type = red",
+            "alcohol in [9.920, 11.921]",
+            "volatile acidity in [0.239, 0.473]",
+            "free sulfur dioxide in [16.864, 31.452]",
+            "sulphates in [0.441, 0.722]"
+          ]
+        }
+      ]
+    }
+  ]
+}

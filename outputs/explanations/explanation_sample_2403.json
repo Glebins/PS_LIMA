@@ -1,0 +1,401 @@
+{
+  "sample_id": 2403,
+  "regime": "borderline_white",
+  "true_quality": 5,
+  "true_label": 0,
+  "blackbox_pred": 1,
+  "blackbox_prob": 0.5004,
+  "selection_mode": "strict_pure",
+  "perturbation_strategy": "gaussian_type",
+  "proximity_weighted": true,
+  "instance_features": {
+    "type": "white",
+    "fixed acidity": 5.2,
+    "volatile acidity": 0.17,
+    "citric acid": 0.27,
+    "residual sugar": 0.7,
+    "chlorides": 0.03,
+    "free sulfur dioxide": 11.0,
+    "total sulfur dioxide": 68.0,
+    "density": 0.9922,
+    "pH": 3.3,
+    "sulphates": 0.41,
+    "alcohol": 9.8
+  },
+  "projected_features": [
+    "free sulfur dioxide",
+    "alcohol",
+    "citric acid",
+    "total sulfur dioxide"
+  ],
+  "so2_clamped_neighbors": 1,
+  "metrics": {
+    "local_fidelity": 0.76,
+    "weighted_fidelity": 0.7565664853848934,
+    "covered_fidelity": 1.0,
+    "coverage": 0.176,
+    "target_class_coverage": 0.4230769230769231,
+    "mean_selected_purity": 1.0,
+    "mean_kuznetsov_stability": 0.9833333333333334,
+    "mean_stability_score": 0.6630348916789354,
+    "covers_explained_instance": false,
+    "n_selected_concepts": 3,
+    "avg_intent_size": 3.0,
+    "n_features_used": 4,
+    "used_features": [
+      "alcohol",
+      "citric acid",
+      "free sulfur dioxide",
+      "total sulfur dioxide"
+    ],
+    "lattice_total_concepts": 707,
+    "fragment_nodes": 14,
+    "target_class_nbr_rate": 0.416
+  },
+  "selected_concepts": [
+    {
+      "concept_id": 397,
+      "support": 25,
+      "support_ratio": 0.1,
+      "weighted_support": 0.0971,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.684,
+      "weighted_fidelity": 0.6853,
+      "kuznetsov_stability": 0.9875,
+      "margin_confidence": 0.3294,
+      "stability_score": 0.6585,
+      "covers_instance": false,
+      "n_active_features": 3,
+      "clauses": [
+        "type = white",
+        "free sulfur dioxide in [14.227, 31.626]",
+        "alcohol in [10.032, 11.712]",
+        "citric acid in [0.245, 0.400]"
+      ],
+      "intervals": {
+        "free sulfur dioxide": [
+          14.2265,
+          31.6261
+        ],
+        "alcohol": [
+          10.0324,
+          11.7117
+        ],
+        "citric acid": [
+          0.245,
+          0.4003
+        ]
+      },
+      "extent_sample_indices_preview": [
+        22,
+        27,
+        28,
+        39,
+        68,
+        77,
+        91,
+        100,
+        104,
+        108,
+        112,
+        119,
+        121,
+        126,
+        131
+      ],
+      "neighbors": [
+        {
+          "concept_id": 273,
+          "direction": "more_general",
+          "support": 34,
+          "purity": 0.9706,
+          "weighted_purity": 0.9666,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "alcohol in [10.032, 11.712]"
+          ]
+        },
+        {
+          "concept_id": 203,
+          "direction": "more_general",
+          "support": 39,
+          "purity": 0.9744,
+          "weighted_purity": 0.976,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "alcohol in [9.490, 11.712]",
+            "citric acid in [0.245, 0.400]"
+          ]
+        },
+        {
+          "concept_id": 175,
+          "direction": "more_general",
+          "support": 43,
+          "purity": 0.907,
+          "weighted_purity": 0.8955,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [7.462, 31.626]",
+            "alcohol in [10.032, 11.712]",
+            "citric acid in [0.245, 0.400]"
+          ]
+        },
+        {
+          "concept_id": 618,
+          "direction": "more_specific",
+          "support": 17,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "alcohol in [10.032, 11.712]",
+            "citric acid in [0.245, 0.400]",
+            "total sulfur dioxide in [58.505, 131.437]"
+          ]
+        },
+        {
+          "concept_id": 676,
+          "direction": "more_specific",
+          "support": 15,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "alcohol in [10.032, 11.712]",
+            "citric acid in [0.294, 0.400]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 398,
+      "support": 25,
+      "support_ratio": 0.1,
+      "weighted_support": 0.0935,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.684,
+      "weighted_fidelity": 0.6816,
+      "kuznetsov_stability": 0.9875,
+      "margin_confidence": 0.3254,
+      "stability_score": 0.6565,
+      "covers_instance": false,
+      "n_active_features": 3,
+      "clauses": [
+        "type = white",
+        "free sulfur dioxide in [14.227, 31.626]",
+        "citric acid in [0.245, 0.400]",
+        "total sulfur dioxide in [78.397, 131.437]"
+      ],
+      "intervals": {
+        "free sulfur dioxide": [
+          14.2265,
+          31.6261
+        ],
+        "citric acid": [
+          0.245,
+          0.4003
+        ],
+        "total sulfur dioxide": [
+          78.3967,
+          131.4373
+        ]
+      },
+      "extent_sample_indices_preview": [
+        22,
+        28,
+        29,
+        45,
+        68,
+        75,
+        86,
+        108,
+        112,
+        115,
+        119,
+        121,
+        131,
+        183,
+        185
+      ],
+      "neighbors": [
+        {
+          "concept_id": 230,
+          "direction": "more_general",
+          "support": 37,
+          "purity": 0.8378,
+          "weighted_purity": 0.8344,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "total sulfur dioxide in [78.397, 131.437]"
+          ]
+        },
+        {
+          "concept_id": 221,
+          "direction": "more_general",
+          "support": 38,
+          "purity": 0.9474,
+          "weighted_purity": 0.9565,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "citric acid in [0.245, 0.400]",
+            "total sulfur dioxide in [58.505, 131.437]"
+          ]
+        },
+        {
+          "concept_id": 182,
+          "direction": "more_general",
+          "support": 42,
+          "purity": 0.9048,
+          "weighted_purity": 0.8987,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [7.462, 31.626]",
+            "citric acid in [0.245, 0.400]",
+            "total sulfur dioxide in [78.397, 131.437]"
+          ]
+        },
+        {
+          "concept_id": 590,
+          "direction": "more_specific",
+          "support": 18,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "alcohol in [9.490, 11.712]",
+            "citric acid in [0.245, 0.400]",
+            "total sulfur dioxide in [78.397, 131.437]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 426,
+      "support": 23,
+      "support_ratio": 0.092,
+      "weighted_support": 0.0876,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.676,
+      "weighted_fidelity": 0.6758,
+      "kuznetsov_stability": 0.975,
+      "margin_confidence": 0.3734,
+      "stability_score": 0.6742,
+      "covers_instance": false,
+      "n_active_features": 3,
+      "clauses": [
+        "type = white",
+        "free sulfur dioxide in [14.227, 31.626]",
+        "alcohol in [10.032, 11.712]",
+        "total sulfur dioxide in [58.505, 131.437]"
+      ],
+      "intervals": {
+        "free sulfur dioxide": [
+          14.2265,
+          31.6261
+        ],
+        "alcohol": [
+          10.0324,
+          11.7117
+        ],
+        "total sulfur dioxide": [
+          58.5051,
+          131.4373
+        ]
+      },
+      "extent_sample_indices_preview": [
+        22,
+        27,
+        28,
+        61,
+        68,
+        77,
+        91,
+        104,
+        108,
+        112,
+        119,
+        121,
+        128,
+        131,
+        134
+      ],
+      "neighbors": [
+        {
+          "concept_id": 273,
+          "direction": "more_general",
+          "support": 34,
+          "purity": 0.9706,
+          "weighted_purity": 0.9666,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "alcohol in [10.032, 11.712]"
+          ]
+        },
+        {
+          "concept_id": 223,
+          "direction": "more_general",
+          "support": 38,
+          "purity": 0.8684,
+          "weighted_purity": 0.8461,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [7.462, 31.626]",
+            "alcohol in [10.032, 11.712]",
+            "total sulfur dioxide in [58.505, 131.437]"
+          ]
+        },
+        {
+          "concept_id": 181,
+          "direction": "more_general",
+          "support": 42,
+          "purity": 0.9286,
+          "weighted_purity": 0.9264,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "alcohol in [9.490, 11.712]",
+            "total sulfur dioxide in [58.505, 131.437]"
+          ]
+        },
+        {
+          "concept_id": 618,
+          "direction": "more_specific",
+          "support": 17,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "free sulfur dioxide in [14.227, 31.626]",
+            "alcohol in [10.032, 11.712]",
+            "citric acid in [0.245, 0.400]",
+            "total sulfur dioxide in [58.505, 131.437]"
+          ]
+        }
+      ]
+    }
+  ]
+}

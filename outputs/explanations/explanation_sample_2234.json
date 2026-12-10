@@ -1,0 +1,528 @@
+{
+  "sample_id": 2234,
+  "regime": "misclassified_fp",
+  "true_quality": 5,
+  "true_label": 0,
+  "blackbox_pred": 1,
+  "blackbox_prob": 0.6801,
+  "selection_mode": "strict_pure",
+  "perturbation_strategy": "gaussian_type",
+  "proximity_weighted": true,
+  "instance_features": {
+    "type": "white",
+    "fixed acidity": 6.9,
+    "volatile acidity": 0.23,
+    "citric acid": 0.32,
+    "residual sugar": 16.4,
+    "chlorides": 0.045,
+    "free sulfur dioxide": 62.0,
+    "total sulfur dioxide": 153.0,
+    "density": 0.9972,
+    "pH": 3.22,
+    "sulphates": 0.42,
+    "alcohol": 10.5
+  },
+  "projected_features": [
+    "volatile acidity",
+    "alcohol",
+    "chlorides",
+    "sulphates"
+  ],
+  "so2_clamped_neighbors": 0,
+  "metrics": {
+    "local_fidelity": 0.724,
+    "weighted_fidelity": 0.7258947904419973,
+    "covered_fidelity": 1.0,
+    "coverage": 0.648,
+    "target_class_coverage": 0.7012987012987013,
+    "mean_selected_purity": 1.0,
+    "mean_kuznetsov_stability": 1.0,
+    "mean_stability_score": 0.6870812379129411,
+    "covers_explained_instance": true,
+    "n_selected_concepts": 3,
+    "avg_intent_size": 1.6666666666666667,
+    "n_features_used": 4,
+    "used_features": [
+      "alcohol",
+      "chlorides",
+      "sulphates",
+      "volatile acidity"
+    ],
+    "lattice_total_concepts": 703,
+    "fragment_nodes": 14,
+    "target_class_nbr_rate": 0.924
+  },
+  "selected_concepts": [
+    {
+      "concept_id": 16,
+      "support": 112,
+      "support_ratio": 0.448,
+      "weighted_support": 0.4547,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.524,
+      "weighted_fidelity": 0.5229,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.3857,
+      "stability_score": 0.6929,
+      "covers_instance": true,
+      "n_active_features": 2,
+      "clauses": [
+        "type = white",
+        "volatile acidity in [0.080, 0.251]",
+        "alcohol in [10.190, 12.412]"
+      ],
+      "intervals": {
+        "volatile acidity": [
+          0.08,
+          0.2513
+        ],
+        "alcohol": [
+          10.1895,
+          12.4117
+        ]
+      },
+      "extent_sample_indices_preview": [
+        0,
+        2,
+        4,
+        5,
+        6,
+        13,
+        16,
+        17,
+        21,
+        22,
+        25,
+        26,
+        27,
+        31,
+        33
+      ],
+      "neighbors": [
+        {
+          "concept_id": 3,
+          "direction": "more_general",
+          "support": 166,
+          "purity": 0.9819,
+          "weighted_purity": 0.9817,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [10.190, 12.412]"
+          ]
+        },
+        {
+          "concept_id": 2,
+          "direction": "more_general",
+          "support": 166,
+          "purity": 0.9639,
+          "weighted_purity": 0.9684,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.251]"
+          ]
+        },
+        {
+          "concept_id": 50,
+          "direction": "more_specific",
+          "support": 78,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.251]",
+            "alcohol in [10.190, 12.412]",
+            "chlorides in [0.014, 0.048]"
+          ]
+        },
+        {
+          "concept_id": 52,
+          "direction": "more_specific",
+          "support": 77,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.251]",
+            "alcohol in [10.190, 12.412]",
+            "sulphates in [0.394, 0.579]"
+          ]
+        },
+        {
+          "concept_id": 64,
+          "direction": "more_specific",
+          "support": 72,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.251]",
+            "alcohol in [10.190, 12.412]",
+            "sulphates in [0.246, 0.439]"
+          ]
+        },
+        {
+          "concept_id": 66,
+          "direction": "more_specific",
+          "support": 71,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.251]",
+            "alcohol in [10.190, 12.412]",
+            "chlorides in [0.041, 0.077]"
+          ]
+        },
+        {
+          "concept_id": 74,
+          "direction": "more_specific",
+          "support": 66,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.204]",
+            "alcohol in [10.190, 12.412]"
+          ]
+        },
+        {
+          "concept_id": 102,
+          "direction": "more_specific",
+          "support": 57,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.251]",
+            "alcohol in [10.732, 12.412]"
+          ]
+        },
+        {
+          "concept_id": 106,
+          "direction": "more_specific",
+          "support": 55,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.251]",
+            "alcohol in [10.190, 10.732]"
+          ]
+        },
+        {
+          "concept_id": 163,
+          "direction": "more_specific",
+          "support": 46,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.204, 0.251]",
+            "alcohol in [10.190, 12.412]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 139,
+      "support": 53,
+      "support_ratio": 0.212,
+      "weighted_support": 0.2144,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.288,
+      "weighted_fidelity": 0.2826,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.3515,
+      "stability_score": 0.6757,
+      "covers_instance": false,
+      "n_active_features": 2,
+      "clauses": [
+        "type = white",
+        "chlorides in [0.014, 0.041]",
+        "sulphates in [0.246, 0.439]"
+      ],
+      "intervals": {
+        "chlorides": [
+          0.0137,
+          0.0412
+        ],
+        "sulphates": [
+          0.2463,
+          0.4393
+        ]
+      },
+      "extent_sample_indices_preview": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        14,
+        19,
+        21,
+        23,
+        27,
+        39,
+        43,
+        45,
+        56,
+        63
+      ],
+      "neighbors": [
+        {
+          "concept_id": 39,
+          "direction": "more_general",
+          "support": 84,
+          "purity": 0.9881,
+          "weighted_purity": 0.9894,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "chlorides in [0.014, 0.041]"
+          ]
+        },
+        {
+          "concept_id": 27,
+          "direction": "more_general",
+          "support": 107,
+          "purity": 0.9533,
+          "weighted_purity": 0.9548,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "chlorides in [0.014, 0.048]",
+            "sulphates in [0.246, 0.439]"
+          ]
+        },
+        {
+          "concept_id": 237,
+          "direction": "more_specific",
+          "support": 37,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "alcohol in [10.190, 12.412]",
+            "chlorides in [0.014, 0.041]",
+            "sulphates in [0.246, 0.439]"
+          ]
+        },
+        {
+          "concept_id": 244,
+          "direction": "more_specific",
+          "support": 36,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.204, 0.350]",
+            "chlorides in [0.014, 0.041]",
+            "sulphates in [0.246, 0.439]"
+          ]
+        },
+        {
+          "concept_id": 294,
+          "direction": "more_specific",
+          "support": 33,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.251]",
+            "chlorides in [0.014, 0.041]",
+            "sulphates in [0.246, 0.439]"
+          ]
+        },
+        {
+          "concept_id": 297,
+          "direction": "more_specific",
+          "support": 33,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "alcohol in [8.746, 10.732]",
+            "chlorides in [0.014, 0.041]",
+            "sulphates in [0.246, 0.439]"
+          ]
+        },
+        {
+          "concept_id": 341,
+          "direction": "more_specific",
+          "support": 29,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "chlorides in [0.014, 0.041]",
+            "sulphates in [0.246, 0.394]"
+          ]
+        },
+        {
+          "concept_id": 412,
+          "direction": "more_specific",
+          "support": 24,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "chlorides in [0.014, 0.041]",
+            "sulphates in [0.394, 0.439]"
+          ]
+        }
+      ]
+    },
+    {
+      "concept_id": 36,
+      "support": 84,
+      "support_ratio": 0.336,
+      "weighted_support": 0.3342,
+      "purity": 1.0,
+      "weighted_purity": 1.0,
+      "single_fidelity": 0.412,
+      "weighted_fidelity": 0.4024,
+      "kuznetsov_stability": 1.0,
+      "margin_confidence": 0.3853,
+      "stability_score": 0.6926,
+      "covers_instance": false,
+      "n_active_features": 1,
+      "clauses": [
+        "type = white",
+        "alcohol in [10.732, 12.412]"
+      ],
+      "intervals": {
+        "alcohol": [
+          10.7324,
+          12.4117
+        ]
+      },
+      "extent_sample_indices_preview": [
+        0,
+        5,
+        8,
+        14,
+        22,
+        24,
+        27,
+        28,
+        31,
+        32,
+        33,
+        37,
+        39,
+        43,
+        46
+      ],
+      "neighbors": [
+        {
+          "concept_id": 3,
+          "direction": "more_general",
+          "support": 166,
+          "purity": 0.9819,
+          "weighted_purity": 0.9817,
+          "covers_instance": true,
+          "clauses": [
+            "type = white",
+            "alcohol in [10.190, 12.412]"
+          ]
+        },
+        {
+          "concept_id": 97,
+          "direction": "more_specific",
+          "support": 58,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "alcohol in [10.732, 12.412]",
+            "chlorides in [0.014, 0.048]"
+          ]
+        },
+        {
+          "concept_id": 102,
+          "direction": "more_specific",
+          "support": 57,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.080, 0.251]",
+            "alcohol in [10.732, 12.412]"
+          ]
+        },
+        {
+          "concept_id": 113,
+          "direction": "more_specific",
+          "support": 55,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "alcohol in [10.732, 12.412]",
+            "sulphates in [0.394, 0.579]"
+          ]
+        },
+        {
+          "concept_id": 148,
+          "direction": "more_specific",
+          "support": 51,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "alcohol in [10.732, 12.412]",
+            "sulphates in [0.246, 0.439]"
+          ]
+        },
+        {
+          "concept_id": 151,
+          "direction": "more_specific",
+          "support": 50,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "alcohol in [10.732, 12.412]",
+            "chlorides in [0.041, 0.077]"
+          ]
+        },
+        {
+          "concept_id": 159,
+          "direction": "more_specific",
+          "support": 49,
+          "purity": 1.0,
+          "weighted_purity": 1.0,
+          "covers_instance": false,
+          "clauses": [
+            "type = white",
+            "volatile acidity in [0.204, 0.350]",
+            "alcohol in [10.732, 12.412]"
+          ]
+        }
+      ]
+    }
+  ]
+}
